@@ -24,4 +24,6 @@ We plan to have a mobile designed website that will allow a user to create an ac
  
 ## A screenshot of your Jira, Trello, or Project Management Board that shows breakdown of tasks – assigned to group members with a schedule
  
+
+https://docs.google.com/document/d/1uWj9pnO4qs-dT8I_9rMU08yVtzGC5lobzQ9ZrQZiluc/edit?usp=sharing
 	
